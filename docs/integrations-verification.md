@@ -72,5 +72,5 @@ Hindsight(
 
 ### Live Verification & Operational Notes
 - Requires a Band Desktop / `app.band.ai` account, a registered agent (`BAND_AGENT_ID`, `BAND_API_KEY`), and a shared room (`BAND_ROOM_ID`).
-- Verified live with Band Desktop: authenticated agent connection, room subscription, incoming human commands (`Investigate INC-001`, `correction: INC-001 ...`, `verify: INC-001 ...`), reply delivery with user mention, and self-message filtering.
+- Verified live with Band Desktop: authenticated agent connection, room subscription, incoming human commands (`Investigate INC-001`, `correction: INC-001 ...`, `verify: INC-001 ...`), ambiguous-incident clarification prompt, reply delivery with user mention, and self-message filtering (see [Band Desktop Room screenshot](screenshots/08-band-desktop-room.png) and [Hindsight Operations screenshot](screenshots/06-memory-hindsight-operations.jpg)).
 - `SimpleAdapter.judged_turn` expects turns to produce a reply or explicitly call `tools.no_reply` unless handled.

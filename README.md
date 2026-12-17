@@ -120,6 +120,28 @@ Supported commands in your Band Desktop room (or in the **Memory & Band** view):
 
 ---
 
+## Screenshots
+
+### 1. Overview Dashboard
+![Overview Dashboard](docs/screenshots/01-overview-dashboard.jpg)
+
+### 2. Incident Investigation & Hindsight Memory Synthesis
+![Incident Investigation and Hindsight Synthesis](docs/screenshots/02-incident-investigation-hindsight.jpg)
+![Hindsight Synthesis Root Cause and Resolution](docs/screenshots/03-incident-hindsight-synthesis.jpg)
+
+### 3. Memory OFF vs. Memory ON Comparison
+![Observed Difference Memory OFF vs ON](docs/screenshots/04-compare-observed-difference.jpg)
+![Side-by-Side Comparison Panels](docs/screenshots/05-compare-side-by-side.jpg)
+
+### 4. Hindsight Operations & Band AI Collaboration
+![Hindsight Long-Term Memory Operations](docs/screenshots/06-memory-hindsight-operations.jpg)
+![Band Collaboration Feed and Bridge](docs/screenshots/07-band-collaboration-feed.jpg)
+
+### 5. Live Band AI Desktop Room
+![Band AI Desktop Room Collaboration](docs/screenshots/08-band-desktop-room.png)
+
+---
+
 ## REST API Summary
 
 | Method & Endpoint | Purpose |
@@ -175,7 +197,8 @@ PipelineMind/
 │   ├── tests/                    # pytest suites (health, workflow, Band worker)
 │   └── pyproject.toml
 ├── band_worker/worker.py         # Band AI SDK room worker
-├── docs/                         # Architecture & SDK verification notes
+├── docs/                         # Architecture, SDK notes & screenshots gallery
+│   └── screenshots/              # Dashboard & Band Desktop screenshots
 ├── frontend/                     # React + TypeScript + Vite dashboard
 ├── guide/                        # Hackathon problem statement reference
 ├── .env.example                  # Documented environment template (no secrets)
